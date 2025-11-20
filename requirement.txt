@@ -1,0 +1,13 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+tensorflow
+keras
+opencv-python
+pillow
+
+# Optional (for extra utilities and stability)
+imutils
+
